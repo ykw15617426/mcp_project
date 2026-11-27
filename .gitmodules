@@ -1,0 +1,3 @@
+[submodule "vendor/mcp-context-forge"]
+	path = vendor/mcp-context-forge
+	url = https://github.com/IBM/mcp-context-forge.git
